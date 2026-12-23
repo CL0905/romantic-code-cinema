@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#030207">
+<meta name="description" content="一段由程式碼寫成的浪漫告白">
+<title>Love.exe — 給最特別的你</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<noscript>請開啟 JavaScript，讓這份心意開始運行。</noscript>
+
+<section id="terminal" class="terminal-screen">
+  <div class="ambient-grid"></div>
+  <div class="terminal-card">
+    <header class="terminal-header">
+      <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+      <b>love.exe</b><em id="compileState">WRITING</em>
+    </header>
+    <div class="terminal-main">
+      <aside id="lineNums" aria-hidden="true"></aside>
+      <pre id="code"></pre>
+    </div>
+    <footer><span id="statusText">正在把想念編譯成浪漫…</span><span id="percent">0%</span></footer>
+  </div>
+  <button id="run" class="run" type="button"><i>▶</i><span>運行這份告白</span></button>
+  <button id="skipCode" class="skip-code" type="button">立即顯示完整程式碼</button>
+  <p class="headphone">聲音會在你按下運行後開啟 · 建議戴耳機</p>
+</section>
+
+<main id="cinema" class="cinema" aria-hidden="true">
+  <canvas id="artCanvas"></canvas>
+  <canvas id="fxCanvas"></canvas>
+  <div class="scanlines"></div>
+  <div class="code-rain" id="codeRain" aria-hidden="true"></div>
+  <header class="cinema-top">
+    <span>LOVE.EXE</span><span id="sceneCounter">01 / 05</span>
+  </header>
+  <section id="caption" class="caption" aria-live="polite">
+    <p id="chapter">CHAPTER 01 · BLOOM</p>
+    <h1 id="sceneTitle">我把沒說出口的話，種成一朵花</h1>
+    <div id="sceneBody"></div>
+  </section>
+  <div class="timeline"><i id="timelineFill"></i></div>
+  <div class="scene-dots" id="sceneDots" aria-label="場景進度"></div>
+  <div class="cinema-controls">
+    <button id="sound" type="button" aria-label="切換聲音">♫</button>
+    <button id="next" type="button" aria-label="下一幕">下一幕 ›</button>
+  </div>
+  <section id="finalCard" class="final-card" aria-hidden="true">
+    <span>THE CODE HAS ONE ANSWER</span>
+    <h2 id="question">你願意，和我一起寫接下來的故事嗎？</h2>
+    <p id="signature">— 永遠偏向你的我</p>
+    <button id="yes" type="button">我願意 ♥</button>
+    <div id="answer" role="status"></div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
